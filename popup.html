@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>GitHub 全站翻译</title>
+    <style>
+      body {
+        width: 280px;
+        margin: 0;
+        padding: 16px;
+        font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+        color: #1f2328;
+        background: #ffffff;
+      }
+
+      h1 {
+        margin: 0 0 12px;
+        font-size: 16px;
+        font-weight: 600;
+      }
+
+      label {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        font-size: 14px;
+        cursor: pointer;
+      }
+
+      input[type="checkbox"] {
+        width: 16px;
+        height: 16px;
+        accent-color: #0969da;
+      }
+
+      #status {
+        margin-top: 8px;
+        font-size: 12px;
+        color: #57606a;
+      }
+
+      button {
+        width: 100%;
+        margin-top: 12px;
+        padding: 8px 12px;
+        border: 1px solid rgba(31, 35, 40, 0.15);
+        border-radius: 6px;
+        background: #f6f8fa;
+        color: #1f2328;
+        font-size: 14px;
+        cursor: pointer;
+      }
+
+      button:hover {
+        background: #eaeef2;
+      }
+
+      button:disabled {
+        opacity: 0.6;
+        cursor: default;
+      }
+
+      .hint {
+        margin-top: 12px;
+        font-size: 12px;
+        color: #57606a;
+        line-height: 1.5;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>GitHub 全站翻译</h1>
+    <label>
+      <input type="checkbox" id="enabled" />
+      <span>进入 GitHub 自动翻译</span>
+    </label>
+    <div id="status"></div>
+    <button id="translate-now" type="button">立即翻译当前页</button>
+    <div class="hint">翻译仅作用于当前页面上的可见文字；代码块会被自动跳过。</div>
+    <script src="popup.js"></script>
+  </body>
+</html>
